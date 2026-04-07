@@ -9,7 +9,7 @@ export const Heading = () => {
       {/* <div className={styles.headingButtons}> */}
       <OutlineButton
         onClick={() =>
-          window.open("/Hurmain Khalid (Lead React Native).pdf")
+          window.open("/Hurmain Khalid (SE ).pdf")
         }
       >
         My resume
