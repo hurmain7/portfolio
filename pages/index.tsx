@@ -19,11 +19,11 @@ export default function home() {
         <meta property="og:type" content="article" />
         <meta
           property="og:url"
-          content="https://portfolio-pi-nine-5heblgtmtm.vercel.app/"
+          content="https://portfolio-v2-two-teal-30.vercel.app/"
         />
         <meta
           property="og:image"
-          content="https://portfolio-pi-nine-5heblgtmtm.vercel.app/screenshot.png"
+          content="https://portfolio-v2-two-teal-30.vercel.app/screenshot.png"
         />
         <meta
           property="og:description"
@@ -43,7 +43,7 @@ export default function home() {
         <meta name="twitter:creator" content="@hurmainkhalid" />
         <meta
           name="twitter:image"
-          content="https://portfolio-pi-nine-5heblgtmtm.vercel.app/screenshot.png"
+          content="https://portfolio-v2-two-teal-30.vercel.app/screenshot.png"
         />
 
         <meta itemProp="name" content="Hurmain Khalid | Full Stack Developer" />
@@ -53,7 +53,7 @@ export default function home() {
         />
         <meta
           itemProp="image"
-          content="https://portfolio-pi-nine-5heblgtmtm.vercel.app/screenshot.png"
+          content="https://portfolio-v2-two-teal-30.vercel.app/screenshot.png"
         />
         <link
           rel="apple-touch-icon"
