@@ -17,23 +17,23 @@ export const Stats = () => {
             <span className="chip">ReactJS</span>
             <span className="chip">NextJS</span>
             <span className="chip">React Native</span>
+            <span className="chip">Expo</span>
+            <span className="chip">EAS</span>
+            <span className="chip">Over-the-air (OTA)</span>
             <span className="chip">NodeJS</span>
-            <span className="chip">NestJS</span>
             <span className="chip">ExpressJS</span>
             <span className="chip">Postgres</span>
             <span className="chip">MongoDB</span>
             <span className="chip">ReduxJS</span>
-            <span className="chip">React Query</span>
+            <span className="chip">Zustand</span>
+            <span className="chip">MobX</span>
             <span className="chip">Docker</span>
             <span className="chip">CI/CD</span>
             <span className="chip">AWS</span>
-            <span className="chip">DigitalOcean</span>
+            <span className="chip">Terraform</span>
             <span className="chip">Firebase</span>
             <span className="chip">Github</span>
-            <span className="chip">Python</span>
             <span className="chip">Mircoservices</span>
-            <span className="chip">Cypress</span>
-            <span className="chip">GraphQL</span>
 
 
           </div>
